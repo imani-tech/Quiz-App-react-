@@ -4,8 +4,7 @@ import QuizCard from './quizCards'
 
 function App() {
   const [currentQuiz, setCurrentQuiz] = useState(0)  
-  const [quizCompleted, setquizCompleted] = useState(false)
-  console.log(questions.questions)
+  const [quizCompleted, setquizCompleted] = useState(false)  
   function handleCurrentQuiz(){   
     setCurrentQuiz((prev) => {
       if(prev === 7){

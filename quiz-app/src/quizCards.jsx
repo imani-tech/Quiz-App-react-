@@ -1,10 +1,8 @@
 import { useState } from "react"
 function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
-    const [userAnswer, setUserAnswer] = useState(null)
-    console.log(quizArry)
-    console.log(quizArry[0])
-    console.log(quizArry[0].question)
+    const [userAnswer, setUserAnswer] = useState(null)   
     const currentQuestion = quizArry[quizIndex]
+   
     return (
         <>
         <h1>{quizTitle}</h1>
@@ -13,14 +11,17 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
                 <h3 className="question">{currentQuestion.question}</h3>
                 <div className="options" key={currentQuestion.id}>
                     {currentQuestion.options.map((choice, index)=>{
+                        
                         return (
                              <>
-                             <button key={index} onClick={()=>setUserAnswer(index)}>{choice}</button>                        
+                             <button key={index} onClick={()=>{
+                                setUserAnswer(index)                                                          
+                             }} disabled={userAnswer !== null ? true : false}>{choice}</button>                        
                              </>)
                     })}                   
                 </div>
-                <p className="why"></p>
-                <button className="nextButton" onClick={onUpdate}>Next</button>
+              {userAnswer !== null && <p>{currentQuestion.why}</p>}             
+                <button className="nextButton" onClick={onUpdate}>Next</button> 
              
             </div>
         </section>
