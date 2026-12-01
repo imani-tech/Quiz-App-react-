@@ -6,7 +6,7 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
     setUserAnswer(null)
    }
     return (
-        <>
+        <div>
         <h1>{quizTitle}</h1>
         <section className="main">
             <div className="card">
@@ -18,7 +18,8 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
                              <>
                              <button key={index} onClick={()=>{
                                 setUserAnswer(index)                                                          
-                             }} disabled={userAnswer !== null ? true : false} style={ userAnswer !== null ? {backgroundColor: index === currentQuestion.answerIndex ? 'green': index === userAnswer ? "red" : {}}: {}}>{choice}</button>                        
+                             }} disabled={userAnswer !== null ? true : false} 
+                             style={ userAnswer !== null ? {backgroundColor: index === currentQuestion.answerIndex ? 'green': index === userAnswer ? "red" : {}}: {}}>{choice}</button>                        
                              </>)
                     })}                   
                 </div>
@@ -27,7 +28,7 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
              
             </div>
         </section>
-        </>
+        </div>
     )
 }
 export default QuizCard
