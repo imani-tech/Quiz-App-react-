@@ -18,3 +18,15 @@ section{
     justify-content: center;
     flex-direction: column;
 }
+.hr-svg{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+hr{
+    background-color: #414f75;
+    width: 120px;
+    height: 2px;
+    border: none;
+}
