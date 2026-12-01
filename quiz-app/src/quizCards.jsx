@@ -1,4 +1,6 @@
+import { useState } from "react"
 function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
+    const [userAnswer, setUserAnswer] = useState(null)
     console.log(quizArry)
     console.log(quizArry[0])
     console.log(quizArry[0].question)
@@ -10,16 +12,16 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
             <div className="card">
                 <h3 className="question">{currentQuestion.question}</h3>
                 <div className="options" key={currentQuestion.id}>
-                    {currentQuestion.options.map((choice)=>{
+                    {currentQuestion.options.map((choice, index)=>{
                         return (
                              <>
-                             <button>{choice}</button>                        
+                             <button key={index} onClick={()=>setUserAnswer(index)}>{choice}</button>                        
                              </>)
-                    })}
-                   
+                    })}                   
                 </div>
                 <p className="why"></p>
-                <button className="nextButton" onClick={onUpdate}>Next</button>                
+                <button className="nextButton" onClick={onUpdate}>Next</button>
+             
             </div>
         </section>
         </>
