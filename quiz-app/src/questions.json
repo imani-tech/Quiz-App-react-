@@ -1,0 +1,102 @@
+{
+    "quizTitle": "General Knowledge",
+    "questions": [
+        {
+        "id": 0,
+        "question": "What is the longest river in South America by discharge and length?",
+        "options":[
+           "Paraná River",
+            "Orinoco River",
+            "Amazon River",
+            "Magdalena River"
+        ],
+        "answerIndex": 2,
+        "why": "The Amazon River is the largest river by water discharge in the world and the longest in South America."
+    },
+    {
+         "id": 1,
+        "question": "What is the chemical symbol for the element gold on the periodic table?",
+        "options":[
+           "Au",
+            "Ag",
+            "Gd",
+            "go"
+        ],
+        "answerIndex": 0,
+        "why": "The symbol 'Au' comes from the Latin word for gold, aurum, meaning shining dawn."
+    },
+     {
+         "id": 2,
+        "question": "In which year did the RMS Titanic strike an iceberg and sink on its maiden voyage?",
+        "options":[
+           "1905",
+            "1908",
+            "1915",
+            "1912"
+        ],
+        "answerIndex": 3,
+        "why": "The Titanic sank in the early hours of April 15, 1912, after hitting an iceberg in the North Atlantic."
+    },
+     {
+         "id": 3,
+        "question": "Which English author wrote the famous dystopian novel 1984 published in 1949?",
+        "options":[
+           "Aldous Huxley",
+           "George Orwell",
+           "Ray Bradbury",
+            "Ernest Hemingway"
+        ],
+        "answerIndex": 1,
+        "why": "George Orwell (the pen name of Eric Arthur Blair) wrote 1984, introducing concepts like Big Brother and Room 101."
+    },
+    {
+         "id": 4,
+        "question": "Which film won the Academy Award for Best Picture at the 67th Academy Awards in 1995 (for the 1994 film year)?",
+        "options":[
+           "Pulp Fiction",
+            "The Shawshank Redemption",
+            "Forrest Gump",
+            "Four Weddings and a Funeral"
+        ],
+        "answerIndex": 2,
+        "why": "Robert Zemeckis's drama starring Tom Hanks won Best Picture, among several other Oscars."
+    },
+     {
+         "id": 5,
+        "question": "Which country has the largest population in Africa?",
+        "options":[
+           "Nigeria",
+            "Eygpt",
+            "Ethopia",
+            "South Africa"
+        ],
+        "answerIndex": 0,
+        "why": "With over 220 million people, Nigeria is the most populous country in Africa"
+    },
+    {
+         "id": 6,
+        "question": "What is the hottest planet in our solar system?",
+        "options":[
+           "Mercury",
+            "Venus",
+            "Mars",
+            "Jupiter"
+        ],
+        "answerIndex": 1,
+        "why": "Venus has a dense carbon dioxide atmosphere that creates a runaway greenhouse effect, making it hotter than Mercury."
+    },
+     {
+         "id": 7,
+        "question": "Which iconic British rock band famously crossed a zebra crossing outside EMI Recording Studios for the cover of their 1969 album Abbey Road?",
+        "options":[
+           "The Rolling Stones",
+            " Led Zeppelin",
+            "The Beatles",
+            "The Kinks"
+
+        ],
+        "answerIndex": 2,
+        "why": "John, Paul, George, and Ringo walked across the zebra crossing in St John's Wood, London, for the cover"
+    }
+]
+}
