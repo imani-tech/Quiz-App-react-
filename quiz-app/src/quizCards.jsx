@@ -2,7 +2,9 @@ import { useState } from "react"
 function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
     const [userAnswer, setUserAnswer] = useState(null)   
     const currentQuestion = quizArry[quizIndex]
-   
+   function resetState(){
+    setUserAnswer(null)
+   }
     return (
         <>
         <h1>{quizTitle}</h1>
@@ -16,12 +18,12 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
                              <>
                              <button key={index} onClick={()=>{
                                 setUserAnswer(index)                                                          
-                             }} disabled={userAnswer !== null ? true : false}>{choice}</button>                        
+                             }} disabled={userAnswer !== null ? true : false} style={ userAnswer !== null ? {backgroundColor: index === currentQuestion.answerIndex ? 'green': index === userAnswer ? "red" : {}}: {}}>{choice}</button>                        
                              </>)
                     })}                   
                 </div>
               {userAnswer !== null && <p>{currentQuestion.why}</p>}             
-                <button className="nextButton" onClick={onUpdate}>Next</button> 
+                <button className="nextButton" onClick={()=>{onUpdate(); resetState()}}>Next</button> 
              
             </div>
         </section>
