@@ -3,6 +3,7 @@ import questions from './questions.json'
 import QuizCard from './QuizCards'
 import StartPage  from './Startpage'
 
+
 function App() {
   const [currentQuiz, setCurrentQuiz] = useState(0)  
   const [quizCompleted, setquizCompleted] = useState(false)

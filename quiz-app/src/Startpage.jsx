@@ -1,12 +1,14 @@
+import  './WelcomePage.css'
 export default function StartPage({onUpdate}){
     return (
-    <>
+    <section>
 <div className="welcome-card">
+    <hr /> 
   <h3>Welcome to the</h3>
   <h1>Global General Knowledge Challenge</h1>
   
   <p>
-    Put your awareness of the world to the test. This comprehensive 8-question 
+    Put your awareness of the world to the test. <br /> This comprehensive 8-question 
     assessment is designed to evaluate your foundational knowledge across core 
     disciplines, including world geography, historical milestones, and scientific principles.
   </p>
@@ -24,16 +26,17 @@ export default function StartPage({onUpdate}){
     <h4>Participant Guidelines & Honor Code:</h4>
     <p>
       To maintain the fairness and accuracy of your final score, please complete 
-      this challenge independently. Consulting external resources—including search 
+      this challenge independently. <br />Consulting external resources—including search 
       engines, books, notes, or AI assistants—is strictly prohibited.
     </p>
   </div>
 
   <p><em>Ready to see where you stand? Click below to begin.</em></p>
+  <button onClick={onUpdate}>Start Quiz</button>
 </div>
 
-        <button onClick={onUpdate}>Start Quiz</button>
-    </>
+        
+    </section>
 )
 
 }

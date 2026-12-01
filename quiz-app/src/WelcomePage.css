@@ -1,0 +1,20 @@
+/* StartPage css */
+body{
+    margin: 0;
+    background-color: #151d32;
+}
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.welcome-card{ 
+    background-color: #15203b;   
+    color: #fdfdfa;
+    border: 1px solid #2f4165;   
+      display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
