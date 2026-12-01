@@ -19,7 +19,7 @@ function App() {
   return (
    <>
    
-   <QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz}/>
+   <QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz} quizTitle={questions.quizTitle}/>
    </>
    
   )
