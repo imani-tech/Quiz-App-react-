@@ -67,13 +67,18 @@ export default function StartPage({onUpdate}){
   <h3>Welcome to the</h3>
   <h1>Global General Knowledge Challenge</h1>
   
-  <p>
-    Put your awareness of the world to the test. <br /> This comprehensive 8-question 
+  <p className='info'>
+    Put your awareness of the world to the test. This comprehensive 8-question 
     assessment is designed to evaluate your foundational knowledge across core 
     disciplines, including world geography, historical milestones, and scientific principles.
   </p>
 
-  <div className="quiz-details">
+  <div className="quiz-details" style={{marginBottom: 10}}>
+    <div className="icon">
+      <i class="fa-solid fa-book-open" style={{color: "#8ec1fc"}}></i>
+    </div>
+      <div className="vr"></div>
+    <div className="details">
     <h4>What to Expect:</h4>
     <ul>
       <li><strong>Format:</strong> 8 multiple-choice questions</li>
@@ -81,8 +86,13 @@ export default function StartPage({onUpdate}){
       <li><strong>Scoring:</strong> Instant results and performance breakdown upon completion</li>
     </ul>
   </div>
-
-  <div className="integrity-rules">
+</div>
+  <div className=" quiz-details">
+    <div className="icon">
+      <i class="fa-solid fa-shield" style={{color: '#e6ecf8'}}></i>
+    </div>
+     <div className="vr"></div>
+    <div className="integrity-details">
     <h4>Participant Guidelines & Honor Code:</h4>
     <p>
       To maintain the fairness and accuracy of your final score, please complete 
@@ -90,8 +100,8 @@ export default function StartPage({onUpdate}){
       engines, books, notes, or AI assistants—is strictly prohibited.
     </p>
   </div>
-
-  <p><em>Ready to see where you stand? Click below to begin.</em></p>
+</div>
+  <p className='start-text'><em>Ready to see where you stand? Click below to begin.</em></p>
   <button onClick={onUpdate}>Start Quiz</button>
 </div>
 

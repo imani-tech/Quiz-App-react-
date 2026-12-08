@@ -2,12 +2,14 @@
 body{
     margin: 0;
     background-color: #151d32;
+    font-family: "Roboto", sans-serif;
 }
 section{
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    
 }
 .welcome-card{ 
     background-color: #15203b;   
@@ -17,6 +19,7 @@ section{
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    width: 1050px;
 }
 .hr-svg{
     display: flex;
@@ -29,4 +32,82 @@ hr{
     width: 120px;
     height: 2px;
     border: none;
+}
+h3{
+    font-size: 28px;
+    color: #c0d6f4;
+    margin-top: 5px;
+  margin-bottom: 5px;
+}
+h1{
+    color: #fbfbfb;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+.info{
+    text-align: center;
+    margin-left: 50px;
+    margin-right: 50px;
+    color: #d9e1ee;
+    line-height: 1.5;
+    letter-spacing: 1.5px;
+    font-size: 18px;
+}
+.quiz-details{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #202d50;
+    width:700px;
+    height: 120px;
+    gap: 50px;
+    border: 1px solid #2b3a60;
+    border-radius: 20px;
+    padding-top: 5px;
+    
+}
+.icon{
+    font-size: 50px;   
+    margin-bottom: 20px;
+    width: 56px;
+    height: 59px;
+}
+.vr {
+  width: 1px;
+  align-self: center; 
+  background-color: #c5d5ee;
+  flex-shrink: 0;  
+  height: 100px;  
+}
+.details{
+     width: 500px;
+    height: 120px;
+}
+ul{
+    padding: 0;
+    margin-top: 10px;
+}
+.details h4{
+    font-size: 20px;
+    margin: 0;
+    text-align: left;
+}
+ul li::marker{
+    color: #4d9cfb;
+    font-size: 20px;
+}
+
+.integrity-details h4{
+    margin: 0;
+     font-size: 20px;
+    margin: 0;
+}
+.integrity-details p{
+    margin: 0;
+    margin-top: 5px;
+   
+}
+.integrity-details{
+    width: 500px;
+    height: 120px;
 }
