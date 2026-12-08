@@ -1,10 +1,10 @@
-import  './WelcomePage.css'
+import styles from './WelcomePage.module.css'
 export default function StartPage({onUpdate}){
     return (
     <section>
-<div className="welcome-card">
+<div className={styles.welcomeCard}>
 
-    <div className="hr-svg">
+    <div className={styles["hr-svg"]}>
     <hr /> 
  <svg
       width={150}
@@ -64,21 +64,21 @@ export default function StartPage({onUpdate}){
 <hr />
 </div>
 
-  <h3>Welcome to the</h3>
-  <h1>Global General Knowledge Challenge</h1>
+  <h3 className={styles.wel}>Welcome to the</h3>
+  <h1 className={styles.welText}>Global General Knowledge Challenge</h1>
   
-  <p className='info'>
+  <p className={styles.info}>
     Put your awareness of the world to the test. This comprehensive 8-question 
     assessment is designed to evaluate your foundational knowledge across core 
     disciplines, including world geography, historical milestones, and scientific principles.
   </p>
 
-  <div className="quiz-details" style={{marginBottom: 10}}>
-    <div className="icon">
+  <div className={styles["quiz-details"]} style={{marginBottom: 10}}>
+    <div className={styles.icon}>
       <i class="fa-solid fa-book-open" style={{color: "#8ec1fc"}}></i>
     </div>
-      <div className="vr"></div>
-    <div className="details">
+      <div className={styles.vr}></div>
+    <div className={styles.details}>
     <h4>What to Expect:</h4>
     <ul>
       <li><strong>Format:</strong> 8 multiple-choice questions</li>
@@ -87,12 +87,12 @@ export default function StartPage({onUpdate}){
     </ul>
   </div>
 </div>
-  <div className=" quiz-details">
-    <div className="icon">
+  <div className={styles["quiz-details"]}>
+    <div className={styles.icon}>
       <i class="fa-solid fa-shield" style={{color: '#e6ecf8'}}></i>
     </div>
-     <div className="vr"></div>
-    <div className="integrity-details">
+     <div className={styles.vr}></div>
+    <div className={styles["integrity-details"]}>
     <h4>Participant Guidelines & Honor Code:</h4>
     <p>
       To maintain the fairness and accuracy of your final score, please complete 
@@ -101,8 +101,10 @@ export default function StartPage({onUpdate}){
     </p>
   </div>
 </div>
-  <p className='start-text'><em>Ready to see where you stand? Click below to begin.</em></p>
-  <button onClick={onUpdate}>Start Quiz</button>
+  <p className={styles['start-text']}><em>Ready to see where you stand? Click below to begin.</em></p>
+  <button onClick={onUpdate} className={styles.btn}>Start Quiz
+     <span><i class="fa-solid fa-arrow-right" style={{marginLeft: 10}}></i></span>
+     </button>
 </div>
 
         
