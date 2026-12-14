@@ -1,7 +1,7 @@
 import styles from './WelcomePage.module.css'
 export default function StartPage({onUpdate}){
     return (
-    <section>
+    <section className={styles.start}>
 <div className={styles.welcomeCard}>
 
     <div className={styles["hr-svg"]}>

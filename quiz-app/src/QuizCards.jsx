@@ -1,4 +1,5 @@
 import { useState } from "react"
+import style from './QuizCard.module.css'
 function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
     const [userAnswer, setUserAnswer] = useState(null)   
     const currentQuestion = quizArry[quizIndex]
@@ -6,25 +7,38 @@ function QuizCard({ quizArry, onUpdate, quizIndex, quizTitle }){
     setUserAnswer(null)
    }
     return (
-        <div>
-        <h1>{quizTitle}</h1>
-        <section className="main">
-            <div className="card">
-                <h3 className="question">{currentQuestion.question}</h3>
-                <div className="options" key={currentQuestion.id}>
+        <div className={style.wrapper}>
+        <h1 className={style.quizTitle}>{quizTitle}</h1>
+        <section className={style.main}>
+            <div className={style.card}>
+                <h3 className={style.question}>{currentQuestion.question}</h3>
+                <div className={style.options} key={currentQuestion.id}>
                     {currentQuestion.options.map((choice, index)=>{
                         
                         return (
                              <>
-                             <button key={index} onClick={()=>{
+                             <button className={style.optionBtn} key={index} onClick={()=>{
                                 setUserAnswer(index)                                                          
                              }} disabled={userAnswer !== null ? true : false} 
                              style={ userAnswer !== null ? {backgroundColor: index === currentQuestion.answerIndex ? 'green': index === userAnswer ? "red" : {}}: {}}>{choice}</button>                        
                              </>)
                     })}                   
                 </div>
-              {userAnswer !== null && <p>{currentQuestion.why}</p>}             
-                <button className="nextButton" onClick={()=>{onUpdate(); resetState()}}>Next</button> 
+              {userAnswer !== null && (
+                <div className={style["why-wrapper"]}>
+                    <div className={style["info-icon"]}>
+                    <i class="fa-solid fa-circle-info"></i>
+                    </div>
+                    <div className="text-why-wrapper">
+                    <p className={style.cor}>Correct!</p>
+                <p className={style.why}>{currentQuestion.why}</p>
+                </div>
+                </div>
+            )
+                }             
+                <button className={style.nextBtn} onClick={()=>{onUpdate(); resetState()}}>Next
+                     <span><i class="fa-solid fa-arrow-right" style={{marginLeft: 10}}></i></span>
+                    </button> 
              
             </div>
         </section>

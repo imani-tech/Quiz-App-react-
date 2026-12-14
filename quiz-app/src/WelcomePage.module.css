@@ -5,7 +5,7 @@ body{
     font-family: "Roboto", sans-serif;
     padding: 0;
 }
-section{
+.start{
     display: flex;
     align-items: center;
     justify-content: center;
@@ -16,7 +16,7 @@ section{
     background-color: #15203b;   
     color: #fdfdfa;
     border: 1px solid #2f4165;   
-      display: flex;
+    display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
