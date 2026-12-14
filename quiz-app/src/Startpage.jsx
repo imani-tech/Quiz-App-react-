@@ -75,7 +75,7 @@ export default function StartPage({onUpdate}){
 
   <div className={styles["quiz-details"]} style={{marginBottom: 10}}>
     <div className={styles.icon}>
-      <i class="fa-solid fa-book-open" style={{color: "#8ec1fc"}}></i>
+      <i className="fa-solid fa-book-open" style={{color: "#8ec1fc"}}></i>
     </div>
       <div className={styles.vr}></div>
     <div className={styles.details}>
@@ -89,7 +89,7 @@ export default function StartPage({onUpdate}){
 </div>
   <div className={styles["quiz-details"]}>
     <div className={styles.icon}>
-      <i class="fa-solid fa-shield" style={{color: '#e6ecf8'}}></i>
+      <i className="fa-solid fa-shield" style={{color: '#e6ecf8'}}></i>
     </div>
      <div className={styles.vr}></div>
     <div className={styles["integrity-details"]}>
@@ -103,7 +103,7 @@ export default function StartPage({onUpdate}){
 </div>
   <p className={styles['start-text']}><em>Ready to see where you stand? Click below to begin.</em></p>
   <button onClick={onUpdate} className={styles.btn}>Start Quiz
-     <span><i class="fa-solid fa-arrow-right" style={{marginLeft: 10}}></i></span>
+     <span><i className="fa-solid fa-arrow-right" style={{marginLeft: 10}}></i></span>
      </button>
 </div>
 
