@@ -3,6 +3,7 @@
     align-items: center;
     justify-content: center;
     flex-direction: column;
+     font-family: "Roboto Condensed", sans-serif;
 }
 .main-wrapper{
     display: flex;
@@ -13,7 +14,8 @@
     border: 1px solid #1b233a;
     color: #fff;
     width: 1050px;
-    height: 860px;
+    height: 760px;
+    margin-top: 20px;
 }
 .heading{
     margin-bottom: 5px;
@@ -85,7 +87,7 @@
 .messages{
     display: flex;
     align-items: center;
-    justify-content: center;
+    justify-content: stretch;
     gap: 50px;
     background-color: #212a43;
     border-radius: 10px;
@@ -95,6 +97,7 @@
 .i{
     font-size: 45px;
     color: #7cb0ed;
+   margin-left: 30px;
 }
 .ver{
     width: 2px;
@@ -110,4 +113,16 @@
     margin: 5px 0 15px 0;
     font-size: 15px;
     color: #9baed1;
+}
+.retake{
+    margin-top: 30px;
+    width: 190px;
+    height: 45px;
+    font-size: 18px;
+    background-color: #257af9;
+    color: #fff;
+    border: none;
+    border-radius: 10px;  
+   font-weight: 700;
+    font-family: "Roboto Condensed", sans-serif;
 }

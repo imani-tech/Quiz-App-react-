@@ -55,7 +55,7 @@ export default function Results({correctScore, wrongScore}){
             </div>
         </div>
         <button className={styles.retake}>
-            <span><i class="fa-solid fa-rotate"></i></span>
+            <span style={{marginRight: '10px'}}><i class="fa-solid fa-rotate" style={{fontSize: '20px'}}></i></span>
             Retake Quiz
         </button>
 </div>
