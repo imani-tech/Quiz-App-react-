@@ -14,6 +14,7 @@ function App() {
     setCurrentQuiz((prev) => {
       if(prev === 7){
         setquizCompleted(true)
+        return
       } else{
        return prev + 1
       }
@@ -35,11 +36,10 @@ function App() {
    <>
    {!showQuiz && 
    <StartPage onUpdate={handleShowQuiz}/>
-   }
-   {showQuiz && 
-   <QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz} quizTitle={questions.quizTitle} wrong={handleWrongScore} correct={handleCorrectScore}/>
-   }
-   {quizCompleted && <Results />}
+   }  
+  
+  {showQuiz && !quizCompleted && (<QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz} quizTitle={questions.quizTitle} wrong={handleWrongScore} correct={handleCorrectScore}/>)}
+  {showQuiz && quizCompleted && (<Results correctScore={corrScore} wrongScore={wrongScore}/>)}
    </>
    
   )
