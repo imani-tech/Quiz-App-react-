@@ -2,12 +2,12 @@ import styles from './Resultspage.module.css'
 import trophy from './assets/trophy.png'
 export default function Results({correctScore, wrongScore}){
     return(
-    <>       
+    <section className={styles.main} >       
         <div className={styles["main-wrapper"]}>
              <h1>Quiz Results</h1>
             <div className={styles["finish-message"]}>
                 <hr />
-                <img src={trophy}/> 
+                <img src={trophy} width={200}/> 
                 <h2>Great Job!</h2>  
                 <p>You've completed the quiz.</p>             
             </div>
@@ -52,6 +52,6 @@ export default function Results({correctScore, wrongScore}){
             </div>
         </div>
 </div>
-    </>)
+    </section>)
 
 }

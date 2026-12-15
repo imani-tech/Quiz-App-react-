@@ -1,0 +1,27 @@
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.main-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    flex-direction: column;
+    background-color: #121a2f;
+    border: 1px solid #1b233a;
+    color: #fff;
+    width: 1050px;
+    height: 860px;
+}
+.finish-message{ 
+    h2{
+    margin: 0;
+    font-size: 28px;
+    }
+    p{
+        font-size: 15px;
+       margin: 5px 0 0 0;
+    }
+}
