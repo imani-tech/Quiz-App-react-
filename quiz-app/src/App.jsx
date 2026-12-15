@@ -20,9 +20,7 @@ function App() {
       }
     })
   } 
-  console.log(wrongScore) 
-  console.log(corrScore) 
-
+  
  function handleShowQuiz(){
   setShowQuiz(true)
  }

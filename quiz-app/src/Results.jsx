@@ -1,6 +1,20 @@
 import styles from './Resultspage.module.css'
 import trophy from './assets/trophy.png'
 export default function Results({correctScore, wrongScore}){
+let percentage = correctScore / 8 * 100;
+let excelltext;
+let motivationalMessage;
+if(percentage >= 80){
+    excelltext = "Excellent work!";
+    motivationalMessage = "Keep going and aim for even higher score!"
+}else if(percentage >= 50){
+    excelltext = "Good effort!"
+    motivationalMessage = "Nice start! Review what you missed and aim for 80+ next time!"
+
+}else{
+    excelltext = "Keep practising!"
+    motivationalMessage = "Keep your head up! Practice makes progress—give it another shot!"
+}
     return(
     <section className={styles.main} >       
         <div className={styles["main-wrapper"]}>
@@ -16,7 +30,7 @@ export default function Results({correctScore, wrongScore}){
             <div className={styles["card"]}>
                 <div className={styles.top}>   
                     <i className="fa-regular fa-circle-check" style={{color: '#36b67f'}}></i>
-                    <h3 className={styles.score} >6/8</h3>
+                    <h3 className={styles.score} >{`${correctScore}/8`}</h3>
                 </div>
                 <div className={styles.bottom}>
                     <p>Correct Answers</p>
@@ -28,7 +42,7 @@ export default function Results({correctScore, wrongScore}){
                     <span>
 
                     </span>
-                    <h3 className={styles.score}>2</h3>
+                    <h3 className={styles.score}>{wrongScore}</h3>
                 </div>
                 <div className={styles.bottom}>
                     <p>Incorrect Answers</p>
@@ -37,7 +51,7 @@ export default function Results({correctScore, wrongScore}){
             <div className={styles["card"]}>
                 <div className={styles.top}>
                     <i className="fa-solid fa-chart-pie" style={{color: '#5c40c7'}}></i>
-                    <h3>75%</h3>
+                    <h3>{`${percentage}%`}</h3>
                 </div>
                 <div className={styles.bottom}>
                     <p>Your Score</p>
@@ -50,8 +64,8 @@ export default function Results({correctScore, wrongScore}){
             </div>
             <div className={styles.ver}></div>
             <div className={styles["done-message"]}>
-                <p className={styles.message}>Good Effort!</p>
-                <p className={styles.moti}>Keep going and aim for even higher score!</p>
+                <p className={styles.message}>{excelltext}</p>
+                <p className={styles.moti}>{motivationalMessage}</p>
             </div>
         </div>
         <button className={styles.retake}>
