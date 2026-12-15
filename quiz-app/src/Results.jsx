@@ -48,12 +48,16 @@ export default function Results({correctScore, wrongScore}){
             <div className={styles.i}>
                 <i className="fa-regular fa-lightbulb"></i>
             </div>
-            <hr />
-            <div className={styles["done--message"]}>
-                <p className={styles.message}></p>
-                <p className={styles.moti}></p>
+            <div className={styles.ver}></div>
+            <div className={styles["done-message"]}>
+                <p className={styles.message}>Good Effort!</p>
+                <p className={styles.moti}>Keep going and aim for even higher score!</p>
             </div>
         </div>
+        <button className={styles.retake}>
+            <span><i class="fa-solid fa-rotate"></i></span>
+            Retake Quiz
+        </button>
 </div>
     </section>)
 

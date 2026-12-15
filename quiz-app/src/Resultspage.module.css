@@ -18,6 +18,7 @@
 .heading{
     margin-bottom: 5px;
     color: #f7f7f8;
+    font-weight: 900;
 }
 
 .finish-message{ 
@@ -26,6 +27,7 @@
     font-size: 28px;
     text-align: center;
     color: #f7f7f8;
+    font-weight: 900;
     }
     p{
         font-size: 15px;
@@ -79,4 +81,33 @@
         text-align: right;
         color: #a4b7d5;
     }
+}
+.messages{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    background-color: #212a43;
+    border-radius: 10px;
+    margin-top: 30px;
+    width: 600px;
+}
+.i{
+    font-size: 45px;
+    color: #7cb0ed;
+}
+.ver{
+    width: 2px;
+    height: 50px;
+    background-color: #7a89ab;
+}
+.message{
+    margin-bottom: 0;
+    font-weight: 800;
+    font-size: 18px;
+}
+.moti{
+    margin: 5px 0 15px 0;
+    font-size: 15px;
+    color: #9baed1;
 }
