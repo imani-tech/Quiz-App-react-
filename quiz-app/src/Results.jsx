@@ -1,7 +1,7 @@
 import styles from './Resultspage.module.css'
 import trophy from './assets/trophy.png'
 export default function Results({correctScore, wrongScore, onClick}){
-let percentage = correctScore / 8 * 100;
+let percentage = Math.floor(correctScore / 8 * 100);
 let excelltext;
 let motivationalMessage;
 if(percentage >= 80){

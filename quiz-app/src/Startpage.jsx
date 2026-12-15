@@ -1,5 +1,10 @@
 import styles from './WelcomePage.module.css'
+import sound from './assets/start-computer.mp3'
 export default function StartPage({onUpdate}){
+function play(){
+ new Audio(sound).play()
+}
+
     return (
     <section className={styles.start}>
 <div className={styles.welcomeCard}>
@@ -102,7 +107,7 @@ export default function StartPage({onUpdate}){
   </div>
 </div>
   <p className={styles['start-text']}><em>Ready to see where you stand? Click below to begin.</em></p>
-  <button onClick={onUpdate} className={styles.btn}>Start Quiz
+  <button onClick={() => {onUpdate(); play()}} className={styles.btn}>Start Quiz
      <span><i className="fa-solid fa-arrow-right" style={{marginLeft: 10}}></i></span>
      </button>
 </div>
