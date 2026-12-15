@@ -14,8 +14,8 @@ export default function Results({correctScore, wrongScore}){
         
         <div className={styles["info-cards"]}>
             <div className={styles["card"]}>
-                <div className={styles.top}>
-                    <i className="fa-regular fa-circle-check"></i>
+                <div className={styles.top}>   
+                    <i className="fa-regular fa-circle-check" style={{color: '#36b67f'}}></i>
                     <h3 className={styles.score} >6/8</h3>
                 </div>
                 <div className={styles.bottom}>
@@ -24,7 +24,10 @@ export default function Results({correctScore, wrongScore}){
             </div>
             <div className={styles["card"]}>
                 <div className={styles.top}>
-                    <i className="fa-solid fa-circle-xmark"></i>
+                    <i className="fa-solid fa-circle-xmark" style={{color: '#be3f44'}}></i>
+                    <span>
+
+                    </span>
                     <h3 className={styles.score}>2</h3>
                 </div>
                 <div className={styles.bottom}>
@@ -33,7 +36,7 @@ export default function Results({correctScore, wrongScore}){
             </div>
             <div className={styles["card"]}>
                 <div className={styles.top}>
-                    <i className="fa-solid fa-chart-pie"></i>
+                    <i className="fa-solid fa-chart-pie" style={{color: '#5c40c7'}}></i>
                     <h3>75%</h3>
                 </div>
                 <div className={styles.bottom}>

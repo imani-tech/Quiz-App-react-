@@ -39,3 +39,44 @@
         margin: 0;
     }
 }
+.info-cards{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 20px;
+}
+.card{
+    background-color: #1a233a;
+    border: 1px solid #212a40;
+     display: flex;
+    align-items: center;   
+    flex-direction: column;
+    width: 200px; 
+    height: 100px;
+    justify-content: center;
+    border-radius: 10px;
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35%;
+    i{
+        font-size: 2em;
+    }
+    h3{
+        font-size: 1.8em;
+        margin: 0;  
+        color: #fefefd;      
+    }   
+}
+.bottom{    
+    p{
+        margin:10px 0 0 0;
+        font-size: 15px;
+        text-align: right;
+        color: #a4b7d5;
+    }
+}
