@@ -1,6 +1,6 @@
 import styles from './Resultspage.module.css'
 import trophy from './assets/trophy.png'
-export default function Results({correctScore, wrongScore}){
+export default function Results({correctScore, wrongScore, onClick}){
 let percentage = correctScore / 8 * 100;
 let excelltext;
 let motivationalMessage;
@@ -68,7 +68,7 @@ if(percentage >= 80){
                 <p className={styles.moti}>{motivationalMessage}</p>
             </div>
         </div>
-        <button className={styles.retake}>
+        <button className={styles.retake} onClick={()=> onClick()}>
             <span style={{marginRight: '10px'}}><i class="fa-solid fa-rotate" style={{fontSize: '20px'}}></i></span>
             Retake Quiz
         </button>

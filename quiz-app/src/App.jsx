@@ -30,6 +30,13 @@ function App() {
  function handleWrongScore(){
   setWrongScore((prev) => prev + 1)
  }
+ function resetQuiz(){
+  setCurrentQuiz(0)
+  setShowQuiz(false)
+  setquizCompleted(false)
+  setCorrScore(0)
+  setWrongScore(0)
+ }
   return (
    <>
    {!showQuiz && 
@@ -37,7 +44,7 @@ function App() {
    }  
   
   {showQuiz && !quizCompleted && (<QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz} quizTitle={questions.quizTitle} wrong={handleWrongScore} correct={handleCorrectScore}/>)}
-  {showQuiz && quizCompleted && (<Results correctScore={corrScore} wrongScore={wrongScore}/>)}
+  {showQuiz && quizCompleted && (<Results correctScore={corrScore} wrongScore={wrongScore} onClick={resetQuiz}/>)}
    </>
    
   )
