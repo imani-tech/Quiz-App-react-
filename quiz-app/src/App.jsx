@@ -8,8 +8,9 @@ function App() {
   const [currentQuiz, setCurrentQuiz] = useState(0)  
   const [quizCompleted, setquizCompleted] = useState(false)
   const [showQuiz, setShowQuiz] = useState(false)
-   const [corrScore, setCorrScore] = useState(0)  
-    const [wrongScore, setWrongScore] = useState(0)  
+  const [corrScore, setCorrScore] = useState(0)  
+  const [wrongScore, setWrongScore] = useState(0)  
+  const [userAnswers, setUserAnswers] = useState([])
   function handleCurrentQuiz(){   
     setCurrentQuiz((prev) => {
       if(prev === 7){
@@ -36,6 +37,9 @@ function App() {
   setquizCompleted(false)
   setCorrScore(0)
   setWrongScore(0)
+ }
+ function handleUserAnswers(){
+  
  }
   return (
    <>
