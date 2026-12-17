@@ -126,3 +126,10 @@
    font-weight: 700;
     font-family: "Roboto Condensed", sans-serif;
 }
+.retake:hover{
+    cursor: pointer;
+}
+.btns{
+    display: flex;
+    gap: 50px;
+}
