@@ -38,8 +38,9 @@ function App() {
   setCorrScore(0)
   setWrongScore(0)
  }
- function handleUserAnswers(){
-  
+ function handleUserAnswers(questionId, selectedAns){
+  setUserAnswers((prev) => [...prev, {questionId, selectedAns}])
+  console.log(userAnswers)
  }
   return (
    <>
@@ -47,7 +48,7 @@ function App() {
    <StartPage onUpdate={handleShowQuiz}/>
    }  
   
-  {showQuiz && !quizCompleted && (<QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz} quizTitle={questions.quizTitle} wrong={handleWrongScore} correct={handleCorrectScore}/>)}
+  {showQuiz && !quizCompleted && (<QuizCard quizArry={questions.questions} onUpdate={handleCurrentQuiz} quizIndex={currentQuiz} quizTitle={questions.quizTitle} wrong={handleWrongScore} correct={handleCorrectScore} onAnswer={handleUserAnswers}/>) }
   {showQuiz && quizCompleted && (<Results correctScore={corrScore} wrongScore={wrongScore} onClick={resetQuiz}/>)}
    </>
    
